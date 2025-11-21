@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "SafeRide-test",
-    "slug": "SafeRide-test",
+    "slug": "safe-ride-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/safe-ride-logo-normal.png",
@@ -60,6 +60,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "f65afa5e-1ea0-4d86-b912-333bae312011"
+      }
+    },
+    "owner": "jmunoz85"
   }
 }
