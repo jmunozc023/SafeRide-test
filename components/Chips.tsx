@@ -7,7 +7,7 @@ interface ChipsProps {
     style?: ViewStyle;
     textStyle?: TextStyle;
 }
-const Chips: React.FC<ChipsProps> = ({ label, onPress, style, textStyle}) => {
+const Chips= ({ label, onPress, style, textStyle}: ChipsProps) => {
   return (
     <TouchableOpacity
         style={[styles.chip, style]}
