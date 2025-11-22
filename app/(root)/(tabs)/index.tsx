@@ -12,6 +12,7 @@ export default function Index() {
     >
       <Text className="font-bold text-3xl my-10 font-roboto-extrabold">Bienvenido a Safe Ride</Text>
       <Link href="/signin">Sign-In</Link>
+      <Link href="/register">Registro</Link>
 
 
     </View>
