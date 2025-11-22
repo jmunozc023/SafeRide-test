@@ -1,7 +1,7 @@
 import CustomButton from '@/components/CustomButton'
 import Textbox from '@/components/Textbox'
 import React, { useState } from 'react'
-import { ScrollView, StyleSheet, Text, View } from 'react-native'
+import { ScrollView, Text, View } from 'react-native'
 import RNPickerSelect from 'react-native-picker-select'
 import { SafeAreaView } from 'react-native-safe-area-context'
 
@@ -93,5 +93,3 @@ const Register = () => {
 }
 
 export default Register
-
-const styles = StyleSheet.create({})
